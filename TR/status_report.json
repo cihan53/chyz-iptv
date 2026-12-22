@@ -1,653 +1,641 @@
 {
-  "generated_at": "2026-12-21T02:55:09.857331+00:00",
+  "generated_at": "2026-12-22T04:39:27.133424+00:00",
   "summary": {
     "total_tested": 372,
-    "working_count": 265,
-    "unresponsive_count": 107,
-    "success_rate_percent": 71.24
+    "working_count": 267,
+    "unresponsive_count": 105,
+    "success_rate_percent": 71.77
   },
   "unresponsive_channels": [
     {
       "name": "24",
       "url": "https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:49Z"
+      "checked_at": "2026-12-22T04:39:09Z"
     },
     {
       "name": "360",
       "url": "https://turkmedya-live.ercdn.net/tv360/tv360_720p.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:49Z"
+      "checked_at": "2026-12-22T04:39:09Z"
     },
     {
       "name": "360 TV",
       "url": "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:58Z"
+      "checked_at": "2026-12-22T04:39:17Z"
     },
     {
       "name": "5 OCAK TV",
       "url": "https://592f1881b3d5f.streamlock.net/5ocaktv/5ocaktv/chunklist_w1939638168.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:54Z"
+      "checked_at": "2026-12-22T04:39:13Z"
     },
     {
       "name": "A SPOR",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aSPOR/aSPOR_1080p.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:51Z"
+      "checked_at": "2026-12-22T04:39:11Z"
     },
     {
       "name": "AKIT TV",
       "url": "https://akittv-live.ercdn.net/akittv/akittv_720p.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:57Z"
+      "checked_at": "2026-12-22T04:39:16Z"
     },
     {
       "name": "ANADOLUM TV",
       "url": "https://cdn-engelsiztv.yayin.com.tr/engelsiztv/engelsiztv/chunklist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:54Z"
+      "checked_at": "2026-12-22T04:39:13Z"
     },
     {
       "name": "ARAS TV",
       "url": "https://2.rtmp.org/tv217/yayin.stream/chunklist.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:55:01Z"
+      "checked_at": "2026-12-22T04:39:19Z"
     },
     {
       "name": "ASPOR",
       "url": "https://trkvz-live.daioncdn.net/aSPOR/aSPOR.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:55:00Z"
+      "checked_at": "2026-12-22T04:39:18Z"
     },
     {
       "name": "ATV",
       "url": "http://89.187.191.41/ATV-HD-TR/video.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:57Z"
+      "checked_at": "2026-12-22T04:39:15Z"
     },
     {
       "name": "Al QURAN KAREEM - KABE CANLI",
       "url": "https://al-ekhbaria-prod-dub.shahid.net/out/v1/9885cab0a3ec4008b53bae57a27ca76b/index.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:00Z"
+      "checked_at": "2026-12-22T04:39:18Z"
     },
     {
       "name": "Al-Rafidain TV (720p) [Not 24/7]",
       "url": "https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8",
       "status_code": "502",
-      "checked_at": "2026-12-21T02:54:43Z"
+      "checked_at": "2026-12-22T04:39:05Z"
     },
     {
       "name": "BELEMTÜRK",
       "url": "https://edge.socialsmart.tv/belemturktv/bant1/chunks.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:02Z"
+      "checked_at": "2026-12-22T04:39:20Z"
     },
     {
       "name": "BIR TV",
       "url": "https://edge1.socialsmart.tv/birtv/bant1/playlist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:56Z"
+      "checked_at": "2026-12-22T04:39:14Z"
     },
     {
       "name": "BODRUM KENT TV",
       "url": "https://edge1.socialsmart.tv/bodrumkenttv/bant1/chunks.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:01Z"
+      "checked_at": "2026-12-22T04:39:19Z"
     },
     {
       "name": "BRÜKSEL TÜRK",
       "url": "https://live.euromediacenter.com/brukselturk/tracks-v1a1/mono.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:55Z"
+      "checked_at": "2026-12-22T04:39:13Z"
     },
     {
       "name": "BURSA LiNE TV",
       "url": "https://edge1.socialsmart.tv/linetv/bant1/chunks.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:01Z"
+      "checked_at": "2026-12-22T04:39:19Z"
     },
     {
       "name": "BİR TV",
       "url": "https://edge1.socialsmart.tv/birtv/bant1/chunks.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:01Z"
+      "checked_at": "2026-12-22T04:39:19Z"
     },
     {
       "name": "CAY TV",
       "url": "https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:01Z"
+      "checked_at": "2026-12-22T04:39:19Z"
     },
     {
       "name": "CNN TURK",
       "url": "http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/6926/index.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:02Z"
+      "checked_at": "2026-12-22T04:39:20Z"
     },
     {
       "name": "DERiN TV",
       "url": "https://cdn1-derintv.yayin.com.tr/derintv/derintv/chunklist_w1486394141_b1796000.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:00Z"
+      "checked_at": "2026-12-22T04:39:19Z"
     },
     {
       "name": "DHA (720p) [Not 24/7]",
       "url": "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:44Z"
+      "checked_at": "2026-12-22T04:39:06Z"
     },
     {
       "name": "DMAX",
       "url": "http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/2290/index.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:02Z"
+      "checked_at": "2026-12-22T04:39:20Z"
     },
     {
       "name": "Disney Jr. (Turkiye) (1080p) [Geo-blocked]",
       "url": "https://saran-live.ercdn.net/disneyjunior/index.m3u8",
       "status_code": "401",
-      "checked_at": "2026-12-21T02:54:39Z"
+      "checked_at": "2026-12-22T04:39:01Z"
     },
     {
       "name": "EKOTURK",
       "url": "https://ythls.kekikakademi.org/youtube/channel/UCAGVKxpAKwXMWdmcHbrvcwQ.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:55Z"
+      "checked_at": "2026-12-22T04:39:14Z"
     },
     {
       "name": "ETV MANiSA",
       "url": "https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:02Z"
+      "checked_at": "2026-12-22T04:39:20Z"
     },
     {
       "name": "FX (Turkiye) [Geo-blocked]",
       "url": "https://saran-live.ercdn.net/fx/index.m3u8",
       "status_code": "401",
-      "checked_at": "2026-12-21T02:54:41Z"
+      "checked_at": "2026-12-22T04:39:02Z"
     },
     {
       "name": "FiNEST TV",
       "url": "http://media.finest.tv/hls/live.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:57Z"
+      "checked_at": "2026-12-22T04:39:17Z"
     },
     {
       "name": "GUNEYDOGU TV",
       "url": "https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:02Z"
+      "checked_at": "2026-12-22T04:39:20Z"
     },
     {
       "name": "HT SPOR",
       "url": "https://ciner-live.ercdn.net/htSPOR/htSPOR.m3u8",
       "status_code": "403",
-      "checked_at": "2026-12-21T02:55:00Z"
+      "checked_at": "2026-12-22T04:39:18Z"
     },
     {
       "name": "HÜR TV",
       "url": "https://live.euromediacenter.com/hurtv/tracks-v1a1/mono.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:54Z"
+      "checked_at": "2026-12-22T04:39:13Z"
     },
     {
       "name": "KANAL 19",
       "url": "https://live.euromediacenter.com/kanal19/tracks-v1a1/mono.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:55:02Z"
+      "checked_at": "2026-12-22T04:39:20Z"
     },
     {
       "name": "KANAL 3",
       "url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:51Z"
+      "checked_at": "2026-12-22T04:39:10Z"
     },
     {
       "name": "KANAL 32",
       "url": "https://edge1.socialsmart.tv/kanal32/bant1/chunks.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:02Z"
+      "checked_at": "2026-12-22T04:39:20Z"
     },
     {
       "name": "KANAL 33",
       "url": "https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:50Z"
+      "checked_at": "2026-12-22T04:39:10Z"
     },
     {
       "name": "KANAL 34",
       "url": "https://live.euromediacenter.com/kanal34/tracks-v1a1/mono.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:49Z"
+      "checked_at": "2026-12-22T04:39:09Z"
     },
     {
       "name": "KANAL 68",
       "url": "https://live.artidijitalmedya.com/artidijital_kanal68/kanal68/playlist.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:52Z"
+      "checked_at": "2026-12-22T04:39:11Z"
     },
     {
       "name": "KANAL ON 4 TV",
       "url": "https://edge1.socialsmart.tv/on4/bant1/chunks.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:01Z"
+      "checked_at": "2026-12-22T04:39:19Z"
     },
     {
       "name": "KANAL URFA",
       "url": "https://edge1.socialsmart.tv/kanalurfa/bant1/playlist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:50Z"
+      "checked_at": "2026-12-22T04:39:10Z"
     },
     {
       "name": "KANAL Z",
       "url": "https://live.artidijitalmedya.com/artidijital_kanalz/kanalz/playlist.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:52Z"
+      "checked_at": "2026-12-22T04:39:11Z"
     },
     {
       "name": "KARDELEN TV",
       "url": "https://edge1.socialsmart.tv/kardelentv/bant1/playlist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:02Z"
+      "checked_at": "2026-12-22T04:39:20Z"
     },
     {
       "name": "KAY TV",
       "url": "https://live.artidijitalmedya.com/artidijital_kaytv/kaytv1/playlist.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:51Z"
+      "checked_at": "2026-12-22T04:39:11Z"
     },
     {
       "name": "KOCAELİ TV",
       "url": "https://edge1.socialsmart.tv/kocaelitv/bant1/playlist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:51Z"
+      "checked_at": "2026-12-22T04:39:10Z"
     },
     {
       "name": "KRT",
       "url": "https://krtdvr.blutv.com/blutv_krt_live_dvr/live_720p4350000kbps/index.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:55Z"
+      "checked_at": "2026-12-22T04:39:13Z"
     },
     {
       "name": "METROPOL TV",
       "url": "https://edge1.socialsmart.tv/metropoltv/smil/metropoltv/bant1/chunks.m3u8?app=supersatforum",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:51Z"
+      "checked_at": "2026-12-22T04:39:11Z"
     },
     {
       "name": "MUGLA TÜRK TV",
       "url": "https://edge1.socialsmart.tv/muglaturk/bant1/chunks.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:51Z"
+      "checked_at": "2026-12-22T04:39:11Z"
     },
     {
       "name": "NTV",
       "url": "https://emmazbvkkf.turknet.ercdn.net/cnifuowzza/ntv/ntv_720p.m3u8",
       "status_code": "403",
-      "checked_at": "2026-12-21T02:54:58Z"
+      "checked_at": "2026-12-22T04:39:16Z"
     },
     {
       "name": "PAZARCIK TV",
       "url": "https://pazarciktv.ozelip.net:3962/hybrid/play.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:52Z"
+      "checked_at": "2026-12-22T04:39:11Z"
     },
     {
       "name": "RAKUTEN ACTION",
       "url": "https://284824cf70404fdfb6ddf9349009c710.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-ULUSALChannel-6066/master.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:55:03Z"
+      "checked_at": "2026-12-22T04:39:21Z"
     },
     {
       "name": "RAKUTEN COMEDY",
       "url": "https://284824cf70404fdfb6ddf9349009c710.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-ULUSALChannel-6182/master.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:55:03Z"
+      "checked_at": "2026-12-22T04:39:21Z"
     },
     {
       "name": "RAKUTEN CRIME",
       "url": "https://284824cf70404fdfb6ddf9349009c710.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-ULUSALChannel-6217/master.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:55:03Z"
+      "checked_at": "2026-12-22T04:39:21Z"
     },
     {
       "name": "RAKUTEN DRAMA",
       "url": "https://284824cf70404fdfb6ddf9349009c710.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-ULUSALChannel-6096/master.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:55:03Z"
-    },
-    {
-      "name": "REHBER TV",
-      "url": "https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono.m3u8",
-      "status_code": "403",
-      "checked_at": "2026-12-21T02:55:00Z"
+      "checked_at": "2026-12-22T04:39:21Z"
     },
     {
       "name": "SAGLIK CHANEL",
       "url": "https://live.euromediacenter.com/saglikchannel/tracks-v1a1/mono.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:54Z"
+      "checked_at": "2026-12-22T04:39:13Z"
     },
     {
       "name": "SEMERKAND TV WAY",
       "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_6409fdaa68111.smil/playlist.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:55:01Z"
+      "checked_at": "2026-12-22T04:39:20Z"
     },
     {
       "name": "SHOW TV",
       "url": "http://176.65.146.171:9981/stream/channelid/569904314?profile=htsp",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:08Z"
+      "checked_at": "2026-12-22T04:39:26Z"
     },
     {
       "name": "SLOW KARADENIZ TV",
       "url": "https://yayin.slowkaradeniztv.com:3390/multi_web/play.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:55:00Z"
+      "checked_at": "2026-12-22T04:39:18Z"
     },
     {
       "name": "SPORTS TV",
       "url": "https://live.SPORtstv.com.tr/hls/low/SPORtstv_hd/index.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:57Z"
+      "checked_at": "2026-12-22T04:39:15Z"
     },
     {
       "name": "SiNEMA 1001",
       "url": "https://m3u8-proxy-1-urh0.onrender.com/proxy?url=http://65.108.239.207/sinema1001/index.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:56Z"
+      "checked_at": "2026-12-22T04:39:14Z"
     },
     {
       "name": "SiNEMA 1002",
       "url": "https://m3u8-proxy-1-urh0.onrender.com/proxy?url=https://goldvod.org/live/hpgdisco/123456/175.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:56Z"
+      "checked_at": "2026-12-22T04:39:15Z"
     },
     {
       "name": "SiNEMA Aile 2",
       "url": "https://m3u8-proxy-1-urh0.onrender.com/proxy?url=http://apx-me.com:8880/live/live:persian_share/Hs6guU9ziF/49302.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:56Z"
+      "checked_at": "2026-12-22T04:39:14Z"
     },
     {
       "name": "SiNEMA Aksiyon 2",
       "url": "https://m3u8-proxy-1-urh0.onrender.com/proxy?url=http://65.108.239.207/sinemaaksiyon2/index.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:56Z"
+      "checked_at": "2026-12-22T04:39:15Z"
     },
     {
       "name": "SiNEMA Komedi",
       "url": "https://m3u8-proxy-1-urh0.onrender.com/proxy?url=http://65.108.239.207/sinemakomedi/index.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:56Z"
+      "checked_at": "2026-12-22T04:39:14Z"
     },
     {
       "name": "SiNEMA Komedi 2",
       "url": "https://m3u8-proxy-1-urh0.onrender.com/proxy?url=http://apx-me.com:8880/live/live:persian_share/Hs6guU9ziF/49306.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:56Z"
+      "checked_at": "2026-12-22T04:39:14Z"
     },
     {
       "name": "SiNEMA TV 2",
       "url": "https://m3u8-proxy-1-urh0.onrender.com/proxy?url=http://65.108.239.207/sinema2/index.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:56Z"
+      "checked_at": "2026-12-22T04:39:14Z"
     },
     {
       "name": "SiNEMA Yerli",
       "url": "https://m3u8-proxy-1-urh0.onrender.com/proxy?url=http://apx-me.com:8880/live/live:persian_share/Hs6guU9ziF/49303.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:55Z"
+      "checked_at": "2026-12-22T04:39:14Z"
     },
     {
       "name": "SiNEMA Yerli 2",
       "url": "https://m3u8-proxy-1-urh0.onrender.com/proxy?url=http://apx-me.com:8880/live/live:persian_share/Hs6guU9ziF/49293.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:56Z"
+      "checked_at": "2026-12-22T04:39:14Z"
     },
     {
       "name": "TARIM TV",
       "url": "https://content.tvkur.com/l/c7e1da7mm25p552d9u9g/index-1080p.m3u8",
       "status_code": "403",
-      "checked_at": "2026-12-21T02:54:51Z"
+      "checked_at": "2026-12-22T04:39:11Z"
     },
     {
       "name": "TELE 1",
       "url": "https://tele1dvr.blutv.com/blutv_tele1_dvr2/live_720p2000000kbps/index.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:55Z"
+      "checked_at": "2026-12-22T04:39:14Z"
     },
     {
-      "name": "TGRT HABER",
-      "url": "https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber_1080p.m3u8",
-      "status_code": "000",
-      "checked_at": "2026-12-21T02:55:03Z"
-    },
-    {
-      "name": "TGRT HABER",
-      "url": "https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8",
-      "status_code": "000",
-      "checked_at": "2026-12-21T02:54:58Z"
+      "name": "TELE1",
+      "url": "https://tele1-live.ercdn.net/tele1/tele1_1080p.m3u8",
+      "status_code": "404",
+      "checked_at": "2026-12-22T04:39:17Z"
     },
     {
       "name": "TH TURK HABER TV",
       "url": "https://edge1.socialsmart.tv/turkhaber/bant1/chunks.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:59Z"
+      "checked_at": "2026-12-22T04:39:17Z"
     },
     {
       "name": "TJK TV 2 (1080p) [Not 24/7]",
       "url": "https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8",
       "status_code": "401",
-      "checked_at": "2026-12-21T02:54:46Z"
+      "checked_at": "2026-12-22T04:39:07Z"
     },
     {
       "name": "TLC",
       "url": "http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/6915/index.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:03Z"
+      "checked_at": "2026-12-22T04:39:20Z"
     },
     {
       "name": "TOKAT TV",
       "url": "https://cdn-tokattv.yayin.com.tr/tokattv/tokattv/chunklist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:01Z"
+      "checked_at": "2026-12-22T04:39:20Z"
     },
     {
       "name": "TRAKYA TÜRK TV",
       "url": "https://live.artidijitalmedya.com/artidijital_trakyaturk/trakyaturk/playlist.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:53Z"
+      "checked_at": "2026-12-22T04:39:13Z"
     },
     {
       "name": "TRT 4K",
       "url": "http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/4001/index.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:49Z"
+      "checked_at": "2026-12-22T04:39:08Z"
     },
     {
       "name": "TRT Belgesel (720p)",
       "url": "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8",
       "status_code": "403",
-      "checked_at": "2026-12-21T02:54:45Z"
+      "checked_at": "2026-12-22T04:39:07Z"
     },
     {
       "name": "TRT COCUK",
       "url": "https://kanal7dvr.blutv.com/blutv_kanal7_dvr2/live_720p2000000kbps/index.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:55Z"
+      "checked_at": "2026-12-22T04:39:13Z"
     },
     {
       "name": "TRT COCUK",
       "url": "https://trn03.tulix.tv/gt-trtcocuk/index.m3u8",
       "status_code": "403",
-      "checked_at": "2026-12-21T02:54:55Z"
+      "checked_at": "2026-12-22T04:39:14Z"
     },
     {
       "name": "TRT SPOR",
       "url": "http://176.65.146.171:9981/stream/channelid/835819132?profile=htsp",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:09Z"
+      "checked_at": "2026-12-22T04:39:26Z"
     },
     {
       "name": "TRT SPOR YILDIZ",
       "url": "http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/2145/index.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:03Z"
+      "checked_at": "2026-12-22T04:39:21Z"
     },
     {
       "name": "TRT SPOR YILDIZ",
       "url": "http://162.212.179.33:80/dvrfl05/gin-trtSPOR2/playlist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:00Z"
+      "checked_at": "2026-12-22T04:39:19Z"
     },
     {
       "name": "TRT Spor (1440p) [Geo-blocked]",
       "url": "https://tv-trtspor1.medya.trt.com.tr/master.m3u8",
       "status_code": "403",
-      "checked_at": "2026-12-21T02:54:47Z"
+      "checked_at": "2026-12-22T04:39:07Z"
     },
     {
       "name": "TRT1",
       "url": "http://176.65.146.171:9981/stream/channelid/838617424?profile=htsp",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:53Z"
+      "checked_at": "2026-12-22T04:39:13Z"
     },
     {
       "name": "TURKHABER",
       "url": "https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:58Z"
+      "checked_at": "2026-12-22T04:39:16Z"
     },
     {
       "name": "TV 100",
       "url": "https://tv100.daioncdn.net/tv100/tv100_1080p.m3u8?app=web",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:55Z"
+      "checked_at": "2026-12-22T04:39:14Z"
     },
     {
       "name": "TV 25",
       "url": "https://cdn-tv25.yayin.com.tr/tv25/tv25/chunklist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:51Z"
+      "checked_at": "2026-12-22T04:39:11Z"
     },
     {
       "name": "TV 4",
       "url": "https://turkmedya-live.ercdn.net/tv4/tv4_720p.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:56Z"
+      "checked_at": "2026-12-22T04:39:14Z"
     },
     {
       "name": "TV 48",
       "url": "https://ajansplay.com:5443/ULUSALApp/streams/tv48.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:57Z"
+      "checked_at": "2026-12-22T04:39:16Z"
     },
     {
       "name": "TV 52",
       "url": "https://edge1.socialsmart.tv/tv52/bant1/playlist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:52Z"
+      "checked_at": "2026-12-22T04:39:11Z"
     },
     {
       "name": "TV A",
       "url": "https://live.artidijitalmedya.com/artidijital_tva/tva/chunks.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:53Z"
+      "checked_at": "2026-12-22T04:39:13Z"
     },
     {
       "name": "TV NET",
       "url": "https://tvnet-live.lg.mncdn.com/tvnet/tvnet/playlist.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:55:03Z"
+      "checked_at": "2026-12-22T04:39:21Z"
     },
     {
       "name": "TV100",
       "url": "https://tv100-live.daioncdn.net/tv100/tv100_1080p.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:48Z"
+      "checked_at": "2026-12-22T04:39:08Z"
     },
     {
       "name": "TV4",
       "url": "https://turkmedya-live.ercdn.net/tv4/tv4.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:54:57Z"
+      "checked_at": "2026-12-22T04:39:15Z"
     },
     {
       "name": "TiViTURK",
       "url": "https://stream.tiviturk.de/live/tiviturk.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:59Z"
+      "checked_at": "2026-12-22T04:39:17Z"
     },
     {
       "name": "TÜRK KLİNİKLERİ TV",
       "url": "http://mn-nl.mncdn.com/turkiyeklinikleri/smil:turkiyeklinikleri/chunklist_b3128000.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:51Z"
+      "checked_at": "2026-12-22T04:39:11Z"
     },
     {
       "name": "TÜRKMENELİ TV",
       "url": "https://135962.global.ssl.fastly.net/5ff366a512987e2c0a3dabfe/live_14378e1002eb11ef9cb025207067897a/index.fmp4.m3u8",
       "status_code": "404",
-      "checked_at": "2026-12-21T02:55:00Z"
+      "checked_at": "2026-12-22T04:39:19Z"
     },
     {
       "name": "VAN GOLU TV",
       "url": "https://cdn1-vangolutv.yayin.com.tr/vangolutv/amlst:vangolutv/playlist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:52Z"
+      "checked_at": "2026-12-22T04:39:11Z"
     },
     {
       "name": "VRT",
       "url": "https://vrttv.ozelip.com:3644/multi_web/play_720.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:51Z"
+      "checked_at": "2026-12-22T04:39:11Z"
     },
     {
       "name": "VTV TÜRK",
       "url": "https://ip252.ozelip.com:22524/marstv/marstv/chunklist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:54:52Z"
+      "checked_at": "2026-12-22T04:39:11Z"
     },
     {
       "name": "beIN Sports 1 Turk (1080p)",
       "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8",
       "status_code": "403",
-      "checked_at": "2026-12-21T02:54:37Z"
+      "checked_at": "2026-12-22T04:38:59Z"
     },
     {
       "name": "beIN Sports 2 Turk (1080p)",
       "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8",
       "status_code": "403",
-      "checked_at": "2026-12-21T02:54:38Z"
+      "checked_at": "2026-12-22T04:38:59Z"
     },
     {
       "name": "beIN Sports 3 Turk (1080p)",
       "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8",
       "status_code": "403",
-      "checked_at": "2026-12-21T02:54:38Z"
+      "checked_at": "2026-12-22T04:38:59Z"
     },
     {
       "name": "beIN Sports 4 Turk (1080p)",
       "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8",
       "status_code": "403",
-      "checked_at": "2026-12-21T02:54:38Z"
+      "checked_at": "2026-12-22T04:38:59Z"
     },
     {
       "name": "iCEL TV",
       "url": "https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:02Z"
+      "checked_at": "2026-12-22T04:39:20Z"
     },
     {
       "name": "ÖNDE TV",
       "url": "https://ondetv.ozelip.com.tr:3390/hybrid/play.m3u8",
       "status_code": "000",
-      "checked_at": "2026-12-21T02:55:00Z"
+      "checked_at": "2026-12-22T04:39:18Z"
     }
   ]
 }
